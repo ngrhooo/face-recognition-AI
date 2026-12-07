@@ -31,7 +31,7 @@ face-recognition-AI/
 │   ├── accuracy.png
 │   ├── loss.png
 │   └── confusion_matrix.png
-└── dataset/                    # Tidak di-commit (lihat bagian Dataset)
+└── dataset/                    # Gambar train & test (npz tidak di-commit)
 ```
 
 ## Instalasi
@@ -74,7 +74,7 @@ dataset/
     └── fer2013_processed.npz   # hasil preprocessing (dibuat otomatis)
 ```
 
-Folder `dataset/` tidak disertakan di repositori karena ukurannya besar. Unduh FER2013 (format folder gambar) lalu letakkan sesuai struktur di atas.
+Gambar dataset `train/` dan `test/` sudah disertakan di repositori. File `dataset/processed/fer2013_processed.npz` tidak di-commit karena ukurannya >100 MB; file tersebut dibuat otomatis saat menjalankan `src/preprocessing.py`.
 
 ## Pipeline Training
 
