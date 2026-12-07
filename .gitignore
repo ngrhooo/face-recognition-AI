@@ -9,8 +9,8 @@ __pycache__/
 *.egg-info/
 .pytest_cache/
 
-# Dataset mentah & hasil preprocessing (ukuran besar)
-dataset/
+# Hasil preprocessing (file >100 MB, tidak bisa di-commit langsung)
+dataset/processed/*.npz
 
 # Artefak hasil prediksi
 models/*.npz
